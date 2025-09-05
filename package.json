@@ -1,0 +1,16 @@
+{
+  "name": "clinicai-vapi-webhook",
+  "version": "1.0.0",
+  "description": "Simple webhook for ClinicAI VAPI integration",
+  "main": "simple-webhook.js",
+  "scripts": {
+    "start": "node simple-webhook.js",
+    "dev": "node simple-webhook.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
